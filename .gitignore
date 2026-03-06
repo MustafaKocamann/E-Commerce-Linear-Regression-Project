@@ -1,0 +1,23 @@
+# Environment related
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data sets (Exclude raw data to prevent large uploads and maintain privacy)
+Ecommerce Customers
+*.csv
+*.xlsx
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+.DS_Store
